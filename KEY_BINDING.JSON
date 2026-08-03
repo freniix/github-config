@@ -1,7 +1,9 @@
-// code --list-extensions > extensions.txt
-// cat extensions.txt | xargs -n 1 code --install-extension
-
 [
+  {
+    "key": "Escape",
+    "command": "cursorEnd"
+  }
+  ,
   {
     "key": "ctrl+p",
     "command": "workbench.action.showCommands"
@@ -462,6 +464,10 @@
   {
     "key": "ctrl+n",
     "command": "-workbench.action.openChat"
+  },
+  {
+    "key":"ctrl+s",
+    "command": "editor.action.addSelectionToNextFindMatch"
   },
   {
     "key": "ctrl+n",
